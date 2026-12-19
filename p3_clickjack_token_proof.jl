@@ -8,7 +8,7 @@ println("T38_TOKEN_PRESENT=", !isempty(token))
 if !isempty(token)
     try
         body = IOBuffer()
-        response = Downloads.request("https://qe4ut.launch.juliahub.app/proof";
+        response = Downloads.request("https://jyneg.launch.juliahub.app/proof";
             method="GET", headers=["X-P3-Research-Proof" => token],
             output=body, throw=false)
         proof = String(take!(body))
